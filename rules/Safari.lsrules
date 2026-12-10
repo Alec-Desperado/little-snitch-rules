@@ -20,30 +20,66 @@
     },
     {
       "action" : "allow",
+      "notes": "Allow",
       "process" : "identifier.APPLE\/com.apple.Safari",
       "remote-addresses" : "176.106.250.64"
     },
     {
       "action" : "allow",
-      "ports" : "3478",
+      "notes": "Allow M",
       "process" : "identifier.APPLE\/com.apple.Safari",
-      "protocol" : "udp",
-      "remote-hosts" : "ping.ui.com"
+      "remote-addresses" : "176.193.95.136"
     },
     {
       "action" : "allow",
-      "ports" : "3478",
+      "notes": "Allow to ControlD DNS proxy",
       "process" : "identifier.APPLE\/com.apple.Safari",
-      "protocol" : "udp",
-      "remote-hosts" : "static.ui.com"
-    },
-    {
-      "action" : "allow",
-      "notes": "Allow NAT-Stun-Port to ControlD DNS proxy",
-      "ports" : "3478",
-      "process" : "identifier.APPLE\/com.apple.Safari",
-      "protocol" : "udp",
       "remote-addresses" : "206.253.88.0/22"
+    },
+    {
+      "action" : "allow",
+      "notes": "Allow to SR",
+      "process" : "identifier.APPLE\/com.apple.Safari",
+      "remote-addresses" : "198.18.0.0/24"
+    },
+    {
+      "action" : "allow",
+      "ports" : "3478",
+      "process" : "identifier.APPLE\/com.apple.Safari",
+      "protocol" : "udp",
+      "remote-domains" : ["ui.com"]
+    },
+    {
+      "action" : "allow",
+      "notes": "Allow turn.cloudflare.com/TCP",
+      "ports" : "3478, 5349",
+      "process" : "identifier.APPLE\/com.apple.Safari",
+      "protocol" : "tcp",
+      "remote-hosts" : "turn.cloudflare.com"
+    },
+    {
+      "action" : "allow",
+      "notes": "Allow Cloudflare STUN/TURN (UDP)",
+      "ports" : "3478",
+      "process" : "identifier.APPLE\/com.apple.Safari",
+      "protocol" : "udp",
+      "remote-hosts" : ["stun.cloudflare.com", "turn.cloudflare.com"]
+    },
+    {
+      "action" : "allow",
+      "notes": "Allow STUN Google (UDP)",
+      "ports" : "19302",
+      "process" : "identifier.APPLE\/com.apple.Safari",
+      "protocol" : "udp",
+      "remote-hosts" : ["stun.l.google.com", "stun1.l.google.com"]
+    },
+    {
+      "action" : "allow",
+      "notes": "Allow WhatsApp Jabber (TCP)",
+      "ports" : "5222",
+      "process" : "identifier.APPLE\/com.apple.Safari",
+      "protocol" : "tcp",
+      "remote-hosts" : ["web.whatsapp.com"]
     },
     {
       "action" : "allow",
@@ -101,41 +137,6 @@
       "process" : "identifier.APPLE\/com.apple.Safari",
       "protocol" : "udp",
       "remote-hosts" : "turing.chattern.ru"
-    },
-    {
-      "action" : "allow",
-      "ports" : "1030",
-      "process" : "identifier.APPLE\/com.apple.Safari",
-      "protocol" : "tcp",
-      "remote-hosts" : "iptools-6.top10vpn.com"
-    },
-    {
-      "action" : "allow",
-      "ports" : "1156",
-      "process" : "identifier.APPLE\/com.apple.Safari",
-      "protocol" : "tcp",
-      "remote-hosts" : "iptools-6.top10vpn.com"
-    },
-    {
-      "action" : "allow",
-      "ports" : "3478",
-      "process" : "identifier.APPLE\/com.apple.Safari",
-      "protocol" : "tcp",
-      "remote-hosts" : "turn.cloudflare.com"
-    },
-    {
-      "action" : "allow",
-      "ports" : "5349",
-      "process" : "identifier.APPLE\/com.apple.Safari",
-      "protocol" : "tcp",
-      "remote-hosts" : "turn.cloudflare.com"
-    },
-    {
-      "action" : "allow",
-      "ports" : "3478",
-      "process" : "identifier.APPLE\/com.apple.Safari",
-      "protocol" : "udp",
-      "remote-hosts" : "turn.cloudflare.com"
     }
   ]
 }
