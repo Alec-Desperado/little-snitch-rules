@@ -20,6 +20,7 @@
     },
     {
       "action" : "deny",
+      "disabled" : true,
       "notes": "Deny remote-DNS prot:53.",
       "ports" : "53",
       "process": "any",
