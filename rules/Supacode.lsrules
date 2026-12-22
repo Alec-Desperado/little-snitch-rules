@@ -1,0 +1,145 @@
+{
+  "description" : "",
+  "name" : "Supacode",
+  "rules" : [
+    {
+      "action" : "deny",
+      "ports" : "443",
+      "process" : "identifier.9ZLSJ2GN2B\/app.supabit.supacode",
+      "protocol" : "udp",
+      "remote-hosts" : "supacode.sh"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.9ZLSJ2GN2B\/app.supabit.supacode",
+      "protocol" : "tcp",
+      "remote-hosts" : "supacode.sh"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.9ZLSJ2GN2B\/app.supabit.supacode",
+      "protocol" : "tcp",
+      "remote-hosts" : "avatars.githubusercontent.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "22",
+      "process" : "identifier.9ZLSJ2GN2B\/app.supabit.supacode",
+      "protocol" : "tcp",
+      "remote-hosts" : "github.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.9ZLSJ2GN2B\/app.supabit.supacode",
+      "protocol" : "tcp",
+      "remote-hosts" : "github.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.9ZLSJ2GN2B\/app.supabit.supacode",
+      "protocol" : "tcp",
+      "remote-hosts" : "api.github.com",
+      "via" : "path.opt\/homebrew\/Cellar\/gh\/*\/bin\/gh"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.9ZLSJ2GN2B\/app.supabit.supacode",
+      "protocol" : "tcp",
+      "remote-hosts" : "github.com",
+      "via" : "path.opt\/homebrew\/Cellar\/git\/*\/libexec\/git-core\/git-remote-http"
+    },
+    {
+      "action" : "allow",
+      "process" : "identifier.9ZLSJ2GN2B\/app.supabit.supacode",
+      "protocol" : "icmp",
+      "remote-addresses" : "*.*.*.*"
+    },
+    {
+      "action" : "allow",
+      "notes": "Allow to GruGru",
+      "process" : "identifier.9ZLSJ2GN2B\/app.supabit.supacode",
+      "remote-addresses" : "46.160.248.239"
+    },
+    {
+      "action" : "allow",
+      "process" : "\/Applications\/supacode.app\/Contents\/MacOS\/supacode",
+      "protocol" : "tcp",
+      "remote" : "any",
+      "via" : "identifier.APPLE\/com.apple.dig"
+    },
+    {
+      "action" : "allow",
+      "process" : "\/Applications\/supacode.app\/Contents\/MacOS\/supacode",
+      "protocol" : "udp",
+      "remote" : "any",
+      "via" : "identifier.APPLE\/com.apple.dig"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.9ZLSJ2GN2B\/app.supabit.supacode",
+      "protocol" : "tcp",
+      "remote-addresses" : "*.*.*.*",
+      "via" : "path.opt\/homebrew\/Cellar\/curl\/*\/bin\/curl"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.9ZLSJ2GN2B\/app.supabit.supacode",
+      "protocol" : "udp",
+      "remote-addresses" : "*.*.*.*",
+      "via" : "path.opt\/homebrew\/Cellar\/curl\/*\/bin\/curl"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.9ZLSJ2GN2B\/app.supabit.supacode",
+      "protocol" : "tcp",
+      "remote" : "any",
+      "via" : "path.opt\/homebrew\/Cellar\/curl\/*\/bin\/curl"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.9ZLSJ2GN2B\/app.supabit.supacode",
+      "protocol" : "udp",
+      "remote" : "any",
+      "via" : "path.opt\/homebrew\/Cellar\/curl\/*\/bin\/curl"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.9ZLSJ2GN2B\/app.supabit.supacode",
+      "protocol" : "tcp",
+      "remote-hosts" : "api.atuin.sh",
+      "via" : "path.opt\/homebrew\/Cellar\/atuin\/*\/bin\/atuin"
+    },
+    {
+      "action" : "allow",
+      "process" : "identifier.9ZLSJ2GN2B\/app.supabit.supacode",
+      "remote" : "any",
+      "via" : "path.opt\/homebrew\/Cellar\/nmap\/*\/bin\/nmap"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.9ZLSJ2GN2B\/app.supabit.supacode",
+      "protocol" : "tcp",
+      "remote-hosts" : "api.github.com",
+      "via" : "\/Users\/desperado\/.local\/share\/uv\/python\/cpython-3.14.10-macos-aarch64-none\/bin\/python3.14"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.9ZLSJ2GN2B\/app.supabit.supacode",
+      "protocol" : "tcp",
+      "remote-hosts" : "sr-conf.7607437.ru",
+      "via" : "\/Users\/desperado\/.local\/share\/uv\/python\/cpython-3.14.10-macos-aarch64-none\/bin\/python3.14"
+    }
+  ]
+}
