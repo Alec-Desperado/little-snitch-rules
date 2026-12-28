@@ -4,6 +4,12 @@
   "rules" : [
     {
       "action" : "allow",
+      "notes": "Allow to SR",
+      "process" : "identifier.APPLE\/com.apple.Safari",
+      "remote-addresses" : "198.18.0.0/15"
+    },
+    {
+      "action" : "allow",
       "notes": "Allow HTTPS",
       "ports" : "443",
       "process" : "identifier.APPLE\/com.apple.Safari",
@@ -11,8 +17,8 @@
       "remote" : "any"
     },
     {
-      "action" : "deny",
-      "notes": "Deny QUIC",
+      "action" : "allow",
+      "notes": "Allow QUIC",
       "ports" : "443",
       "process" : "identifier.APPLE\/com.apple.Safari",
       "protocol" : "udp",
@@ -20,20 +26,58 @@
     },
     {
       "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.APPLE\/com.apple.Safari",
+      "protocol" : "tcp",
+      "remote-addresses" : "17.0.0.0/8"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.APPLE\/com.apple.Safari",
+      "protocol" : "udp",
+      "remote-addresses" : "17.0.0.0/8"
+    },
+    {
+      "action" : "allow",
       "notes": "Allow",
       "process" : "identifier.APPLE\/com.apple.Safari",
+      "protocol" : "tcp",
+      "remote-addresses" : "176.106.250.64"
+    },
+    {
+      "action" : "allow",
+      "notes": "Allow",
+      "process" : "identifier.APPLE\/com.apple.Safari",
+      "protocol" : "udp",
       "remote-addresses" : "176.106.250.64"
     },
     {
       "action" : "allow",
       "notes": "Allow M",
       "process" : "identifier.APPLE\/com.apple.Safari",
+      "protocol" : "tcp",
+      "remote-addresses" : "176.193.95.136"
+    },
+    {
+      "action" : "allow",
+      "notes": "Allow M",
+      "process" : "identifier.APPLE\/com.apple.Safari",
+      "protocol" : "udp",
       "remote-addresses" : "176.193.95.136"
     },
     {
       "action" : "allow",
       "notes": "Allow GruGru",
       "process" : "identifier.APPLE\/com.apple.Safari",
+      "protocol" : "tcp",
+      "remote-addresses" : "46.160.248.239"
+    },
+    {
+      "action" : "allow",
+      "notes": "Allow GruGru",
+      "process" : "identifier.APPLE\/com.apple.Safari",
+      "protocol" : "udp",
       "remote-addresses" : "46.160.248.239"
     },
     {
@@ -44,9 +88,99 @@
     },
     {
       "action" : "allow",
-      "notes": "Allow to SR",
       "process" : "identifier.APPLE\/com.apple.Safari",
-      "remote-addresses" : "198.18.0.0/15"
+      "protocol" : "tcp",
+      "remote-addresses" : "2001:db8::/32"
+    },
+    {
+      "action" : "allow",
+      "process" : "identifier.APPLE\/com.apple.Safari",
+      "protocol" : "udp",
+      "remote-addresses" : "2001:db8::/32"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.APPLE\/com.apple.Safari",
+      "protocol" : "tcp",
+      "remote-addresses" : "2620:149::/32"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.APPLE\/com.apple.Safari",
+      "protocol" : "udp",
+      "remote-addresses" : "2620:149::/32"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.APPLE\/com.apple.Safari",
+      "protocol" : "tcp",
+      "remote-addresses" : "2620:149:af6::/48"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.APPLE\/com.apple.Safari",
+      "protocol" : "udp",
+      "remote-addresses" : "2620:149:af6::/48"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.APPLE\/com.apple.Safari",
+      "protocol" : "tcp",
+      "remote-addresses" : "2a01:b740:a08::/48"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.APPLE\/com.apple.Safari",
+      "protocol" : "udp",
+      "remote-addresses" : "2a01:b740:a08::/48"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.APPLE\/com.apple.Safari",
+      "protocol" : "tcp",
+      "remote-addresses" : "2a01:b740::/32"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.APPLE\/com.apple.Safari",
+      "protocol" : "udp",
+      "remote-addresses" : "2a01:b740::/32"
+    },
+    {
+      "action" : "allow",
+      "ports" : "123",
+      "process" : "identifier.APPLE\/com.apple.Safari",
+      "protocol" : "udp",
+      "remote-hosts" : "time.apple.com"
+    },
+    {
+      "action" : "allow",
+      "ports": "443, 80, 5223, 2197",
+      "process" : "identifier.APPLE\/com.apple.Safari",
+      "protocol" : "tcp",
+      "remote-domains": ["push.apple.com"]
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.APPLE\/com.apple.Safari",
+      "protocol" : "tcp",
+      "remote-domains" : ["ui.direct"]
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.APPLE\/com.apple.Safari",
+      "protocol" : "udp",
+      "remote-domains" : ["ui.direct"]
     },
     {
       "action" : "allow",
@@ -78,6 +212,14 @@
       "process" : "identifier.APPLE\/com.apple.Safari",
       "protocol" : "udp",
       "remote-hosts" : ["stun.l.google.com", "stun1.l.google.com"]
+    },
+    {
+      "action" : "allow",
+      "notes": "Allow STUN Google (UDP)",
+      "ports" : "19302",
+      "process" : "identifier.APPLE\/com.apple.Safari",
+      "protocol" : "udp",
+      "remote-addresses" : ["74.125.250.129"]
     },
     {
       "action" : "allow",

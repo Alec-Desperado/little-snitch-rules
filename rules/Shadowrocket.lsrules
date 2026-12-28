@@ -79,6 +79,12 @@
     },
     {
       "action" : "allow",
+      "notes": "Allow to ControlD DNS proxy",
+      "process" : "identifier.JBJ55K5C9X\/com.liguangming.Shadowrocket.PacketTunnel",
+      "remote-addresses" : "206.253.88.0/22"
+    },
+    {
+      "action" : "allow",
       "process" : "identifier.JBJ55K5C9X\/com.liguangming.Shadowrocket.PacketTunnel",
       "protocol" : "tcp",
       "remote-addresses" : "2001:db8::/32"
@@ -154,6 +160,13 @@
     },
     {
       "action" : "allow",
+      "ports": "443, 80, 5223, 2197",
+      "process" : "identifier.JBJ55K5C9X\/com.liguangming.Shadowrocket.PacketTunnel",
+      "protocol" : "tcp",
+      "remote-domains": ["push.apple.com"]
+    },
+    {
+      "action" : "allow",
       "ports" : "443",
       "process" : "identifier.JBJ55K5C9X\/com.liguangming.Shadowrocket.PacketTunnel",
       "protocol" : "tcp",
@@ -168,10 +181,42 @@
     },
     {
       "action" : "allow",
-      "ports": "443, 80, 5223, 2197",
+      "ports" : "3478",
+      "process" : "identifier.JBJ55K5C9X\/com.liguangming.Shadowrocket.PacketTunnel",
+      "protocol" : "udp",
+      "remote-domains" : ["ui.com"]
+    },
+    {
+      "action" : "allow",
+      "notes": "Allow turn.cloudflare.com/TCP",
+      "ports" : "3478, 5349",
       "process" : "identifier.JBJ55K5C9X\/com.liguangming.Shadowrocket.PacketTunnel",
       "protocol" : "tcp",
-      "remote-domains": ["push.apple.com"]
+      "remote-hosts" : "turn.cloudflare.com"
+    },
+    {
+      "action" : "allow",
+      "notes": "Allow Cloudflare STUN/TURN (UDP)",
+      "ports" : "3478",
+      "process" : "identifier.JBJ55K5C9X\/com.liguangming.Shadowrocket.PacketTunnel",
+      "protocol" : "udp",
+      "remote-hosts" : ["stun.cloudflare.com", "turn.cloudflare.com"]
+    },
+    {
+      "action" : "allow",
+      "notes": "Allow STUN Google (UDP)",
+      "ports" : "19302",
+      "process" : "identifier.JBJ55K5C9X\/com.liguangming.Shadowrocket.PacketTunnel",
+      "protocol" : "udp",
+      "remote-hosts" : ["stun.l.google.com", "stun1.l.google.com"]
+    },
+    {
+      "action" : "allow",
+      "notes": "Allow WhatsApp Jabber (TCP)",
+      "ports" : "5222",
+      "process" : "identifier.JBJ55K5C9X\/com.liguangming.Shadowrocket.PacketTunnel",
+      "protocol" : "tcp",
+      "remote-hosts" : ["web.whatsapp.com"]
     },
     {
       "action" : "allow",

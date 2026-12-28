@@ -1,6 +1,6 @@
 {
   "description": "Additional rules for Apple IPv4 and IPv6.",
-  "name": "Apple Supplemental Rules",
+  "name": "Apple IPv4 and IPv6 Rules",
   "rules": [
     {
       "action": "allow",
