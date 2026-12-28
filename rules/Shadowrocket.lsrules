@@ -1,0 +1,198 @@
+{
+  "description" : "",
+  "name" : "Shadowrocket",
+  "rules" : [
+    {
+      "action" : "allow",
+      "process" : "identifier.JBJ55K5C9X\/com.liguangming.Shadowrocket",
+      "remote-addresses" : "198.18.0.0/15"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.JBJ55K5C9X\/com.liguangming.Shadowrocket",
+      "protocol" : "tcp",
+      "remote" : "any"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.JBJ55K5C9X\/com.liguangming.Shadowrocket",
+      "protocol" : "udp",
+      "remote" : "any"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.JBJ55K5C9X\/com.liguangming.Shadowrocket.PacketTunnel",
+      "protocol" : "tcp",
+      "remote-addresses" : "17.0.0.0/8"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.JBJ55K5C9X\/com.liguangming.Shadowrocket.PacketTunnel",
+      "protocol" : "udp",
+      "remote-addresses" : "17.0.0.0/8"
+    },
+    {
+      "action" : "allow",
+      "notes": "Allow",
+      "process" : "identifier.JBJ55K5C9X\/com.liguangming.Shadowrocket.PacketTunnel",
+      "protocol" : "tcp",
+      "remote-addresses" : "176.106.250.64"
+    },
+    {
+      "action" : "allow",
+      "notes": "Allow",
+      "process" : "identifier.JBJ55K5C9X\/com.liguangming.Shadowrocket.PacketTunnel",
+      "protocol" : "udp",
+      "remote-addresses" : "176.106.250.64"
+    },
+    {
+      "action" : "allow",
+      "notes": "Allow M",
+      "process" : "identifier.JBJ55K5C9X\/com.liguangming.Shadowrocket.PacketTunnel",
+      "protocol" : "tcp",
+      "remote-addresses" : "176.193.95.136"
+    },
+    {
+      "action" : "allow",
+      "notes": "Allow M",
+      "process" : "identifier.JBJ55K5C9X\/com.liguangming.Shadowrocket.PacketTunnel",
+      "protocol" : "udp",
+      "remote-addresses" : "176.193.95.136"
+    },
+    {
+      "action" : "allow",
+      "notes": "Allow GruGru",
+      "process" : "identifier.JBJ55K5C9X\/com.liguangming.Shadowrocket.PacketTunnel",
+      "protocol" : "tcp",
+      "remote-addresses" : "46.160.248.239"
+    },
+    {
+      "action" : "allow",
+      "notes": "Allow GruGru",
+      "process" : "identifier.JBJ55K5C9X\/com.liguangming.Shadowrocket.PacketTunnel",
+      "protocol" : "udp",
+      "remote-addresses" : "46.160.248.239"
+    },
+    {
+      "action" : "allow",
+      "process" : "identifier.JBJ55K5C9X\/com.liguangming.Shadowrocket.PacketTunnel",
+      "protocol" : "tcp",
+      "remote-addresses" : "2001:db8::/32"
+    },
+    {
+      "action" : "allow",
+      "process" : "identifier.JBJ55K5C9X\/com.liguangming.Shadowrocket.PacketTunnel",
+      "protocol" : "udp",
+      "remote-addresses" : "2001:db8::/32"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.JBJ55K5C9X\/com.liguangming.Shadowrocket.PacketTunnel",
+      "protocol" : "tcp",
+      "remote-addresses" : "2620:149::/32"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.JBJ55K5C9X\/com.liguangming.Shadowrocket.PacketTunnel",
+      "protocol" : "udp",
+      "remote-addresses" : "2620:149::/32"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.JBJ55K5C9X\/com.liguangming.Shadowrocket.PacketTunnel",
+      "protocol" : "tcp",
+      "remote-addresses" : "2620:149:af6::/48"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.JBJ55K5C9X\/com.liguangming.Shadowrocket.PacketTunnel",
+      "protocol" : "udp",
+      "remote-addresses" : "2620:149:af6::/48"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.JBJ55K5C9X\/com.liguangming.Shadowrocket.PacketTunnel",
+      "protocol" : "tcp",
+      "remote-addresses" : "2a01:b740:a08::/48"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.JBJ55K5C9X\/com.liguangming.Shadowrocket.PacketTunnel",
+      "protocol" : "udp",
+      "remote-addresses" : "2a01:b740:a08::/48"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.JBJ55K5C9X\/com.liguangming.Shadowrocket.PacketTunnel",
+      "protocol" : "tcp",
+      "remote-addresses" : "2a01:b740::/32"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.JBJ55K5C9X\/com.liguangming.Shadowrocket.PacketTunnel",
+      "protocol" : "udp",
+      "remote-addresses" : "2a01:b740::/32"
+    },
+    {
+      "action" : "allow",
+      "ports" : "123",
+      "process" : "identifier.JBJ55K5C9X\/com.liguangming.Shadowrocket.PacketTunnel",
+      "protocol" : "udp",
+      "remote-hosts" : "time.apple.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.JBJ55K5C9X\/com.liguangming.Shadowrocket.PacketTunnel",
+      "protocol" : "tcp",
+      "remote-domains" : ["ui.direct"]
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.JBJ55K5C9X\/com.liguangming.Shadowrocket.PacketTunnel",
+      "protocol" : "udp",
+      "remote-domains" : ["ui.direct"]
+    },
+    {
+      "action" : "allow",
+      "ports": "443, 80, 5223, 2197",
+      "process" : "identifier.JBJ55K5C9X\/com.liguangming.Shadowrocket.PacketTunnel",
+      "protocol" : "tcp",
+      "remote-domains": ["push.apple.com"]
+    },
+    {
+      "action" : "allow",
+      "ports" : "8443",
+      "process" : "identifier.JBJ55K5C9X\/com.liguangming.Shadowrocket.PacketTunnel",
+      "protocol" : "tcp",
+      "remote-hosts" : "myzji.fltx.site"
+    },
+    {
+      "action" : "allow",
+      "ports" : "8443",
+      "process" : "identifier.JBJ55K5C9X\/com.liguangming.Shadowrocket.PacketTunnel",
+      "protocol" : "tcp",
+      "remote-hosts" : "xawzx.otsx.site"
+    },
+    {
+      "action" : "allow",
+      "ports" : "24917",
+      "process" : "identifier.JBJ55K5C9X\/com.liguangming.Shadowrocket.PacketTunnel",
+      "protocol" : "tcp",
+      "remote-hosts" : "sfukh.rght.site"
+    }
+  ]
+}

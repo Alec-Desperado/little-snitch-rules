@@ -32,6 +32,12 @@
     },
     {
       "action" : "allow",
+      "notes": "Allow GruGru",
+      "process" : "identifier.APPLE\/com.apple.Safari",
+      "remote-addresses" : "46.160.248.239"
+    },
+    {
+      "action" : "allow",
       "notes": "Allow to ControlD DNS proxy",
       "process" : "identifier.APPLE\/com.apple.Safari",
       "remote-addresses" : "206.253.88.0/22"
@@ -40,7 +46,7 @@
       "action" : "allow",
       "notes": "Allow to SR",
       "process" : "identifier.APPLE\/com.apple.Safari",
-      "remote-addresses" : "198.18.0.0/24"
+      "remote-addresses" : "198.18.0.0/15"
     },
     {
       "action" : "allow",
