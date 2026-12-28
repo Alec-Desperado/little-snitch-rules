@@ -42,42 +42,18 @@
       "action" : "allow",
       "notes": "Allow",
       "process" : "identifier.APPLE\/com.apple.Safari",
-      "protocol" : "tcp",
-      "remote-addresses" : "176.106.250.64"
-    },
-    {
-      "action" : "allow",
-      "notes": "Allow",
-      "process" : "identifier.APPLE\/com.apple.Safari",
-      "protocol" : "udp",
       "remote-addresses" : "176.106.250.64"
     },
     {
       "action" : "allow",
       "notes": "Allow M",
       "process" : "identifier.APPLE\/com.apple.Safari",
-      "protocol" : "tcp",
-      "remote-addresses" : "176.193.95.136"
-    },
-    {
-      "action" : "allow",
-      "notes": "Allow M",
-      "process" : "identifier.APPLE\/com.apple.Safari",
-      "protocol" : "udp",
       "remote-addresses" : "176.193.95.136"
     },
     {
       "action" : "allow",
       "notes": "Allow GruGru",
       "process" : "identifier.APPLE\/com.apple.Safari",
-      "protocol" : "tcp",
-      "remote-addresses" : "46.160.248.239"
-    },
-    {
-      "action" : "allow",
-      "notes": "Allow GruGru",
-      "process" : "identifier.APPLE\/com.apple.Safari",
-      "protocol" : "udp",
       "remote-addresses" : "46.160.248.239"
     },
     {
@@ -184,6 +160,20 @@
     },
     {
       "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.APPLE\/com.apple.Safari",
+      "protocol" : "tcp",
+      "remote-domains" : ["ui.com"]
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.APPLE\/com.apple.Safari",
+      "protocol" : "udp",
+      "remote-domains" : ["ui.com"]
+    },
+    {
+      "action" : "allow",
       "ports" : "3478",
       "process" : "identifier.APPLE\/com.apple.Safari",
       "protocol" : "udp",
@@ -215,6 +205,38 @@
     },
     {
       "action" : "allow",
+      "notes": "Cloudflare",
+      "process" : "identifier.APPLE\/com.apple.Safari",
+      "protocol" : "udp",
+      "remote-addresses" : [
+        "69.195.160.0/19",
+        "90.96.176.0/20",
+        "104.16.0.0/20",
+        "104.16.16.0/20",
+        "104.16.32.0/20",
+        "104.16.48.0/20",
+        "104.16.64.0/20",
+        "104.16.80.0/20",
+        "104.16.96.0/20",
+        "104.16.112.0/20",
+        "104.18.32.0/19",
+        "104.21.0.0/19",
+        "104.21.32.0/19",
+        "104.21.64.0/19",
+        "104.21.96.0/19",
+        "104.21.192.0/19",
+        "104.30.136.0/24",
+        "104.30.137.0/24",
+        "104.30.144.0/21",
+        "150.48.128.0/18",
+        "162.159.128.0/19",
+        "172.65.0.0/19",
+        "172.65.32.0/19",
+        "204.195.192.0/18"
+      ]
+    },
+    {
+      "action" : "allow",
       "notes": "Allow STUN Google (UDP)",
       "ports" : "19302",
       "process" : "identifier.APPLE\/com.apple.Safari",
@@ -228,6 +250,15 @@
       "process" : "identifier.APPLE\/com.apple.Safari",
       "protocol" : "tcp",
       "remote-hosts" : ["web.whatsapp.com"]
+    },
+    {
+      "action" : "allow",
+      "notes": "Allow Datacamp Ltd.",
+      "process" : "identifier.APPLE\/com.apple.Safari",
+      "remote-addresses" : [
+        "89.187.176.0/22",
+        "109.204.36.0/24"
+      ]
     },
     {
       "action" : "allow",
@@ -285,6 +316,38 @@
       "process" : "identifier.APPLE\/com.apple.Safari",
       "protocol" : "udp",
       "remote-hosts" : "turing.chattern.ru"
+    },
+    {
+      "action" : "deny",
+      "process" : "identifier.APPLE\/com.apple.Safari",
+      "remote-domains" : "client.protect.clerk.com"
+    },
+    {
+      "action" : "deny",
+      "ports" : "80",
+      "process" : "identifier.APPLE\/com.apple.Safari",
+      "protocol" : "tcp",
+      "remote" : "any"
+    },
+    {
+      "action" : "deny",
+      "ports" : "992",
+      "process" : "identifier.APPLE\/com.apple.Safari",
+      "protocol" : "tcp",
+      "remote" : "any"
+    },
+    {
+      "action" : "deny",
+      "ports" : "3478",
+      "process" : "identifier.APPLE\/com.apple.Safari",
+      "protocol" : "udp",
+      "remote" : "any"
+    },
+    {
+      "action" : "deny",
+      "direction" : "incoming",
+      "process" : "identifier.APPLE\/com.apple.Safari",
+      "remote" : "any"
     }
   ]
 }
