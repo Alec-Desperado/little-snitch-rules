@@ -234,17 +234,17 @@
     },
     {
       "action" : "allow",
-      "ports" : "8443",
+      "ports" : "443",
       "process" : "identifier.JBJ55K5C9X\/com.liguangming.Shadowrocket.PacketTunnel",
       "protocol" : "tcp",
-      "remote-hosts" : "myzji.fltx.site"
+      "remote-hosts" : ["9.247.215.0/24"]
     },
     {
       "action" : "allow",
       "ports" : "8443",
       "process" : "identifier.JBJ55K5C9X\/com.liguangming.Shadowrocket.PacketTunnel",
       "protocol" : "tcp",
-      "remote-hosts" : "xawzx.otsx.site"
+      "remote-hosts" : ["myzji.fltx.site", "xawzx.otsx.site", "q9fao.rght.site"]
     },
     {
       "action" : "allow",
