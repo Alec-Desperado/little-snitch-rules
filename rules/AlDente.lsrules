@@ -1,0 +1,34 @@
+{
+  "description" : "",
+  "name" : "AlDente",
+  "rules" : [
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.3WVC84GB99\/com.apphousekitchen.aldente-pro",
+      "protocol" : "tcp",
+      "remote-hosts" : "apphousekitchen.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.3WVC84GB99\/com.apphousekitchen.aldente-pro",
+      "protocol" : "tcp",
+      "remote-hosts" : "checkout.paddle.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.3WVC84GB99\/com.apphousekitchen.aldente-pro",
+      "protocol" : "tcp",
+      "remote-hosts" : "v3.paddleapi.com"
+    },
+    {
+      "action" : "deny",
+      "ports" : "443",
+      "process" : "identifier.3WVC84GB99\/com.apphousekitchen.aldente-pro",
+      "protocol" : "udp",
+      "remote-hosts" : "apphousekitchen.com"
+    }
+  ]
+}

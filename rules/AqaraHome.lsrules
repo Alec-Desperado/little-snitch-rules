@@ -1,0 +1,41 @@
+{
+  "description" : "",
+  "name" : "AqaraHome",
+  "rules" : [
+    {
+      "action" : "deny",
+      "ports" : "16888",
+      "process" : "identifier.FH72LTJLXZ\/com.lumiunited.pre.homekit",
+      "protocol" : "udp",
+      "remote-addresses" : "8.8.8.8"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.FH72LTJLXZ\/com.lumiunited.pre.homekit",
+      "protocol" : "tcp",
+      "remote-hosts" : "aiot-cos-cdn-ru2.ks3-rus.ksyuncs.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.FH72LTJLXZ\/com.lumiunited.pre.homekit",
+      "protocol" : "tcp",
+      "remote-hosts" : "cdn.aqara.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.FH72LTJLXZ\/com.lumiunited.pre.homekit",
+      "protocol" : "tcp",
+      "remote-hosts" : "mpush-api.aliyun.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.FH72LTJLXZ\/com.lumiunited.pre.homekit",
+      "protocol" : "tcp",
+      "remote-hosts" : "rpc-ru.aqara.com"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "description" : "",
+  "name" : "Atuin",
+  "rules" : [
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "path.opt\/homebrew\/Cellar\/atuin\/*\/bin\/atuin",
+      "protocol" : "tcp",
+      "remote-hosts" : "api.atuin.sh"
+    }
+  ]
+}

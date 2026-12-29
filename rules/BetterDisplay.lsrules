@@ -1,0 +1,47 @@
+{
+  "description" : "",
+  "name" : "BetterDisplay",
+  "rules" : [
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.299YSU96J7\/pro.betterdisplay.BetterDisplay",
+      "protocol" : "tcp",
+      "remote-hosts" : "api.github.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.299YSU96J7\/pro.betterdisplay.BetterDisplay",
+      "protocol" : "tcp",
+      "remote-hosts" : "betterdisplay.pro"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.299YSU96J7\/pro.betterdisplay.BetterDisplay",
+      "protocol" : "tcp",
+      "remote-hosts" : "checkout.paddle.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.299YSU96J7\/pro.betterdisplay.BetterDisplay",
+      "protocol" : "tcp",
+      "remote-hosts" : "v3.paddleapi.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.299YSU96J7\/pro.betterdisplay.BetterDisplay",
+      "protocol" : "tcp",
+      "remote-hosts" : "waydabber.github.io"
+    },
+    {
+      "action" : "deny",
+      "ports" : "443",
+      "process" : "identifier.299YSU96J7\/pro.betterdisplay.BetterDisplay",
+      "protocol" : "udp"
+    }
+  ]
+}

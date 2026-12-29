@@ -1,0 +1,44 @@
+{
+  "description" : "",
+  "name" : "AppVault",
+  "rules" : [
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.36469R3XY4\/BundleHunt.AppVault",
+      "protocol" : "tcp",
+      "remote-hosts" : "formulae.brew.sh",
+      "via" : "path.opt\/homebrew\/Cellar\/curl\/*\/bin\/curl"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.36469R3XY4\/BundleHunt.AppVault",
+      "protocol" : "tcp",
+      "remote-hosts" : "pypi.org",
+      "via" : "path.opt\/homebrew\/Cellar\/python@3.15\/*\/Frameworks\/Python.framework\/Versions\/3.15\/Resources\/Python.app\/Contents\/MacOS\/Python"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.36469R3XY4\/BundleHunt.AppVault",
+      "protocol" : "tcp",
+      "remote-hosts" : "registry.npmjs.org",
+      "via" : "path.opt\/homebrew\/Cellar\/node\/*\/bin\/node"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.36469R3XY4\/BundleHunt.AppVault",
+      "protocol" : "tcp",
+      "remote" : "any"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.36469R3XY4\/BundleHunt.AppVault",
+      "protocol" : "udp",
+      "remote" : "any"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "description" : "",
+  "name" : "Amnezia",
+  "rules" : [
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.X7UJ388FXK\/com.yourcompany.AmneziaVPN",
+      "protocol" : "tcp",
+      "remote-hosts" : "amnzstrg01.blob.core.windows.net"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.X7UJ388FXK\/com.yourcompany.AmneziaVPN",
+      "protocol" : "tcp",
+      "remote-hosts" : "apple.beaconusercontent.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.X7UJ388FXK\/com.yourcompany.AmneziaVPN",
+      "protocol" : "tcp",
+      "remote-hosts" : "gw-px-le-19333-3w5hsuiikq-ey.a.run.app"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.X7UJ388FXK\/com.yourcompany.AmneziaVPN",
+      "protocol" : "tcp",
+      "remote-hosts" : "gw-px-le-8759.kindstone-1374c603.germanywestcentral.azurecontainerapps.io"
+    },
+    {
+      "action" : "allow",
+      "ports" : "80",
+      "process" : "identifier.X7UJ388FXK\/com.yourcompany.AmneziaVPN",
+      "protocol" : "tcp",
+      "remote-hosts" : "gw.amnezia.org"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.X7UJ388FXK\/com.yourcompany.AmneziaVPN",
+      "protocol" : "tcp",
+      "remote-hosts" : "s3.eu-north-1.amazonaws.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.X7UJ388FXK\/com.yourcompany.AmneziaVPN",
+      "protocol" : "tcp",
+      "remote-hosts" : "samsung.beaconusercontent.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.X7UJ388FXK\/com.yourcompany.AmneziaVPN",
+      "protocol" : "tcp",
+      "remote-hosts" : "v8p8j7pmit.eu-central-1.awsapprunner.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.X7UJ388FXK\/com.yourcompany.AmneziaVPN",
+      "protocol" : "tcp",
+      "remote-hosts" : "www2.cloudrusercontent.com"
+    }
+  ]
+}

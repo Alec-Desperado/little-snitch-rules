@@ -1,0 +1,76 @@
+{
+  "description" : "",
+  "name" : "Bitwarden",
+  "rules" : [
+    {
+      "action" : "allow",
+      "ports" : "53",
+      "process" : "identifier.LTZ2PFU5D6\/com.bitwarden.desktop",
+      "protocol" : "udp",
+      "remote-addresses" : "8.8.4.4"
+    },
+    {
+      "action" : "allow",
+      "ports" : "53",
+      "process" : "identifier.LTZ2PFU5D6\/com.bitwarden.desktop",
+      "protocol" : "udp",
+      "remote-addresses" : "100.64.0.1"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.LTZ2PFU5D6\/com.bitwarden.desktop",
+      "protocol" : "tcp",
+      "remote-hosts" : "api.bitwarden.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.LTZ2PFU5D6\/com.bitwarden.desktop",
+      "protocol" : "tcp",
+      "remote-hosts" : "api.pwnedpasswords.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.LTZ2PFU5D6\/com.bitwarden.desktop",
+      "protocol" : "tcp",
+      "remote-hosts" : "artifacts.bitwarden.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.LTZ2PFU5D6\/com.bitwarden.desktop",
+      "protocol" : "tcp",
+      "remote-hosts" : "bitwardenxx5keu3w.blob.core.windows.net"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.LTZ2PFU5D6\/com.bitwarden.desktop",
+      "protocol" : "tcp",
+      "remote-hosts" : "icons.bitwarden.net"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.LTZ2PFU5D6\/com.bitwarden.desktop",
+      "protocol" : "tcp",
+      "remote-hosts" : "identity.bitwarden.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.LTZ2PFU5D6\/com.bitwarden.desktop",
+      "protocol" : "tcp",
+      "remote-hosts" : "notifications.bitwarden.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.LTZ2PFU5D6\/com.bitwarden.desktop",
+      "protocol" : "udp",
+      "remote-hosts" : "api.pwnedpasswords.com"
+    }
+  ]
+}

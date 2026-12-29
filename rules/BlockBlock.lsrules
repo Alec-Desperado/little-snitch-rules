@@ -1,0 +1,13 @@
+{
+  "description" : "",
+  "name" : "BlockBlock",
+  "rules" : [
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.VBG97UB4TA\/com.objective-see.blockblock.helper",
+      "protocol" : "tcp",
+      "remote-hosts" : "objective-see.org"
+    }
+  ]
+}
