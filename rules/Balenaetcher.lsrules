@@ -4,52 +4,28 @@
   "rules": [
     {
       "action": "allow",
-      "process": "/Applications/balenaEtcher.app/Contents/MacOS/balenaEtcher",
-      "remote-domains": [
-        "balena-cloud.com",
-        "balena.io",
-        "github.com",
-        "githubusercontent.com",
-        "sentry.io"
-      ],
-      "protocol": "tcp",
-      "ports": "443"
-    },
-    {
-      "action": "allow",
-      "process": "/Applications/balenaEtcher.app/Contents/MacOS/balenaEtcher",
-      "remote-domains": [
-        "balena-cloud.com",
-        "balena.io",
-        "googleapis.com"
-      ],
-      "protocol": "udp",
-      "ports": "443"
-    },
-    {
-      "action": "allow",
+      "ports": "443",
       "process": "identifier.66H43P8FRG/io.balena.etcher",
-      "remote-hosts": [
-        "efp.balena.io",
-        "o95242.ingest.sentry.io"
-      ],
       "protocol": "tcp",
-      "ports": "443"
+      "remote-domains": [
+        "balena-cloud.com",
+        "balena.io"
+      ]
     },
     {
       "action": "deny",
-      "process": "/Applications/balenaEtcher.app/Contents/MacOS/balenaEtcher",
-      "remote": "any",
-      "direction": "incoming"
+      "direction": "incoming",
+      "process": "identifier.66H43P8FRG/io.balena.etcher",
+      "remote": "any"
     },
     {
       "action": "deny",
-      "process": "/Applications/balenaEtcher.app/Contents/MacOS/balenaEtcher",
+      "ports": "443",
+      "process": "identifier.66H43P8FRG/io.balena.etcher",
       "remote-domains": [
         "gstatic.com",
         "sentry.io"
-      ],
-      "ports": "443"
+      ]
     }
   ]
 }
