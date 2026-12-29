@@ -1,6 +1,6 @@
 {
   "description" : "Find your Apple devices like iPhone, Apple Watch, AirPods and more with Find My.",
-  "name" : "Find My",
+  "name" : "Apple Find My",
   "rules" : [
     {
       "action" : "allow",

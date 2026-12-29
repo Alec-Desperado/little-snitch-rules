@@ -1,6 +1,6 @@
 {
   "description" : "Safari",
-  "name" : "Safari",
+  "name" : "Apple Safari",
   "rules" : [
     {
       "action" : "allow",
@@ -143,6 +143,55 @@
       "process" : "identifier.APPLE\/com.apple.Safari",
       "protocol" : "tcp",
       "remote-domains": ["push.apple.com"]
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.APPLE\/com.apple.Safari.SafeBrowsing",
+      "protocol" : "tcp",
+      "remote-hosts" : "apple-relay.cloudflare.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.APPLE\/com.apple.Safari.SafeBrowsing",
+      "protocol" : "tcp",
+      "remote-hosts" : "apple-safebrowsing.googleapis.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.APPLE\/com.apple.Safari.SafeBrowsing",
+      "protocol" : "tcp",
+      "remote-hosts" : "ohttp-relay1.fastly-edge.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.APPLE\/com.apple.Safari.SafeBrowsing",
+      "protocol" : "tcp",
+      "remote-hosts" : "websitereview.corp.apple.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.APPLE\/com.apple.Safari.SafeBrowsing",
+      "protocol" : "udp",
+      "remote-hosts" : "apple-safebrowsing.googleapis.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.APPLE\/com.apple.Safari.SafeBrowsing",
+      "protocol" : "udp",
+      "remote-hosts" : "safebrowsing.googleapis.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.APPLE\/com.apple.Safari.SafeBrowsing",
+      "protocol" : "udp",
+      "remote-hosts" : "websitereview.corp.apple.com"
     },
     {
       "action" : "allow",
