@@ -67,6 +67,7 @@
     },
     {
       "action" : "allow",
+      "owner" : "system",
       "process" : "identifier.X7UJ388FXK\/AmneziaVPN-service",
       "remote" : "any"
     }

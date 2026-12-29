@@ -1,0 +1,19 @@
+{
+  "description" : "",
+  "name" : "macOS Services",
+  "rules" : [
+    {
+      "action" : "allow",
+      "process": "appGroup.macOS",
+      "remote-domains" : [
+        "apple",
+        "apple-cloudkit.com",
+        "apple-mapkit.com",
+        "apple.com",
+        "apple.news",
+        "cdn-apple.com",
+        "mzstatic.com"
+      ]
+    }
+  ]
+}
