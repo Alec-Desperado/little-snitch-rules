@@ -1,6 +1,6 @@
 {
   "name": "balena-etcher",
-  "description": "Rules for BalenaEtcher - Flash OS images to SD cards & USB drives.",
+  "description": "BalenaEtcher",
   "rules": [
     {
       "action": "allow",
