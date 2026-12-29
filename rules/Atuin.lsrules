@@ -4,6 +4,7 @@
   "rules" : [
     {
       "action" : "allow",
+      "owner": "any",
       "ports" : "443",
       "process" : "path.opt\/homebrew\/Cellar\/atuin\/*\/bin\/atuin",
       "protocol" : "tcp",

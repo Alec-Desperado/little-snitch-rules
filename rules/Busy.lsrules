@@ -1,0 +1,48 @@
+{
+  "description" : "",
+  "name" : "Busy",
+  "rules" : [
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.N4RA379GBW\/com.busymac.busycal3",
+      "protocol" : "tcp",
+      "remote-hosts" : "versioncheck.busymac.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.N4RA379GBW\/com.busymac.busycal3",
+      "protocol" : "tcp",
+      "remote-hosts" : "weatherkit.busymac.workers.dev"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.N4RA379GBW\/com.busymac.busycal3",
+      "protocol" : "udp",
+      "remote-hosts" : "weatherkit.busymac.workers.dev"
+    },
+    {
+      "action" : "deny",
+      "ports" : "443",
+      "process" : "identifier.N4RA379GBW\/com.busymac.busycontacts",
+      "protocol" : "tcp",
+      "remote-hosts" : "downloads.busymac.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.N4RA379GBW\/com.busymac.busycontacts",
+      "protocol" : "tcp",
+      "remote-hosts" : "versioncheck.busymac.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.N4RA379GBW\/com.busymac.busycontacts",
+      "protocol" : "tcp",
+      "remote-hosts" : "www.busymac.com"
+    }
+  ]
+}
