@@ -64,6 +64,11 @@
       "process" : "identifier.X7UJ388FXK\/com.yourcompany.AmneziaVPN",
       "protocol" : "tcp",
       "remote-hosts" : "www2.cloudrusercontent.com"
+    },
+    {
+      "action" : "allow",
+      "process" : "identifier.X7UJ388FXK\/AmneziaVPN-service",
+      "remote" : "any"
     }
   ]
 }

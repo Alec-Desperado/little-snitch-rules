@@ -1,0 +1,90 @@
+{
+  "description" : "",
+  "name" : "AppStore",
+  "rules" : [
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.APPLE\/com.apple.AppStore",
+      "protocol" : "tcp",
+      "remote-hosts" : "amp-account.itunes.apple.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.APPLE\/com.apple.AppStore",
+      "protocol" : "tcp",
+      "remote-hosts" : "amp-api-edge.apps.apple.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.APPLE\/com.apple.AppStore",
+      "protocol" : "tcp",
+      "remote-hosts" : "amp-api-search-edge.apps.apple.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.APPLE\/com.apple.AppStore",
+      "protocol" : "tcp",
+      "remote-hosts" : "amp-api.apps.apple.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.APPLE\/com.apple.AppStore",
+      "protocol" : "tcp",
+      "remote-hosts" : "configuration.apple.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.APPLE\/com.apple.AppStore",
+      "protocol" : "tcp",
+      "remote-hosts" : "fpinit.itunes.apple.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.APPLE\/com.apple.AppStore",
+      "protocol" : "tcp",
+      "remote-hosts" : "is1-ssl.mzstatic.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.APPLE\/com.apple.AppStore",
+      "protocol" : "tcp",
+      "remote-hosts" : "s.mzstatic.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.APPLE\/com.apple.AppStore",
+      "protocol" : "udp",
+      "remote-hosts" : "amp-api-edge.apps.apple.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.APPLE\/com.apple.AppStore",
+      "protocol" : "udp",
+      "remote-hosts" : "amp-api-search-edge.apps.apple.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.APPLE\/com.apple.AppStore",
+      "protocol" : "udp",
+      "remote-hosts" : "is1-ssl.mzstatic.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.APPLE\/com.apple.FileProviderDaemon.AppStoreService",
+      "protocol" : "udp",
+      "remote-hosts" : "amp-api.apps.apple.com"
+    }
+  ]
+}
