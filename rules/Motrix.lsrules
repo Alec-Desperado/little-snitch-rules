@@ -1,0 +1,62 @@
+{
+  "description" : "",
+  "name" : "Motrix",
+  "rules" : [
+    {
+      "action" : "deny",
+      "ports" : "1900",
+      "process" : "identifier.7VMB56CA56\/app.motrix.native",
+      "protocol" : "udp",
+      "remote-addresses" : "239.255.255.250"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.7VMB56CA56\/app.motrix.native",
+      "protocol" : "tcp",
+      "remote-hosts" : "dl.motrix.app"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.7VMB56CA56\/app.motrix.native",
+      "protocol" : "tcp",
+      "remote-hosts" : "github.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.7VMB56CA56\/app.motrix.native",
+      "protocol" : "tcp",
+      "remote-hosts" : "raw.githubusercontent.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.7VMB56CA56\/app.motrix.native",
+      "protocol" : "tcp",
+      "remote-hosts" : "release-assets.githubusercontent.com"
+    },
+    {
+      "action" : "deny",
+      "ports" : "80",
+      "process" : "identifier.7VMB56CA56\/app.motrix.native",
+      "protocol" : "tcp",
+      "remote" : "any"
+    },
+    {
+      "action" : "allow",
+      "ports" : "6969",
+      "process" : "identifier.7VMB56CA56\/app.motrix.native",
+      "protocol" : "tcp",
+      "remote-hosts" : "bt1.archive.org"
+    },
+    {
+      "action" : "allow",
+      "ports" : "6969",
+      "process" : "identifier.7VMB56CA56\/app.motrix.native",
+      "protocol" : "tcp",
+      "remote-hosts" : "bt2.archive.org"
+    }
+  ]
+}
