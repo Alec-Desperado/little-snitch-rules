@@ -4,11 +4,6 @@
   "rules" : [
     {
       "action" : "allow",
-      "process" : "identifier.JBJ55K5C9X\/com.liguangming.Shadowrocket",
-      "remote-addresses" : "198.18.0.0/15"
-    },
-    {
-      "action" : "allow",
       "ports" : "443",
       "process" : "identifier.JBJ55K5C9X\/com.liguangming.Shadowrocket",
       "protocol" : "tcp",
@@ -23,6 +18,7 @@
     },
     {
       "action" : "allow",
+      "notes": "Allow Apple CIDR/TCP",
       "ports" : "443",
       "process" : "identifier.JBJ55K5C9X\/com.liguangming.Shadowrocket.PacketTunnel",
       "protocol" : "tcp",
@@ -30,6 +26,7 @@
     },
     {
       "action" : "allow",
+      "notes": "Allow Apple CIDR/UDP",
       "ports" : "443",
       "process" : "identifier.JBJ55K5C9X\/com.liguangming.Shadowrocket.PacketTunnel",
       "protocol" : "udp",
@@ -167,6 +164,7 @@
     },
     {
       "action" : "allow",
+      "notes": "Allow Ubiquiti/UniFi Direct connection/TCP",
       "ports" : "443",
       "process" : "identifier.JBJ55K5C9X\/com.liguangming.Shadowrocket.PacketTunnel",
       "protocol" : "tcp",
@@ -174,6 +172,7 @@
     },
     {
       "action" : "allow",
+      "notes": "Allow Ubiquiti/UniFi Direct connection/UDP",
       "ports" : "443",
       "process" : "identifier.JBJ55K5C9X\/com.liguangming.Shadowrocket.PacketTunnel",
       "protocol" : "udp",
@@ -181,6 +180,15 @@
     },
     {
       "action" : "allow",
+      "notes": "Allow Ubiquiti/UniFi TCP",
+      "ports" : "3478",
+      "process" : "identifier.JBJ55K5C9X\/com.liguangming.Shadowrocket.PacketTunnel",
+      "protocol" : "tcp",
+      "remote-domains" : ["ui.com"]
+    },
+    {
+      "action" : "allow",
+      "notes": "Allow Ubiquiti/UniFi UDP",
       "ports" : "3478",
       "process" : "identifier.JBJ55K5C9X\/com.liguangming.Shadowrocket.PacketTunnel",
       "protocol" : "udp",
@@ -234,6 +242,41 @@
     },
     {
       "action" : "allow",
+      "process" : "identifier.JBJ55K5C9X\/com.liguangming.Shadowrocket.PacketTunnel",
+      "protocol" : "icmp",
+      "remote" : "any"
+    },
+    {
+      "action" : "allow",
+      "ports" : "993",
+      "process" : "identifier.JBJ55K5C9X\/com.liguangming.Shadowrocket.PacketTunnel",
+      "protocol" : "tcp",
+      "remote-hosts" : "imap.gmail.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "993",
+      "process" : "identifier.JBJ55K5C9X\/com.liguangming.Shadowrocket.PacketTunnel",
+      "protocol" : "tcp",
+      "remote-hosts" : "imap.yandex.com"
+    },
+    {
+      "action" : "allow",
+      "notes": "TODO: Need to check",
+      "ports" : "80",
+      "process" : "identifier.JBJ55K5C9X\/com.liguangming.Shadowrocket.PacketTunnel",
+      "protocol" : "tcp",
+      "remote-hosts" : "nuc-cdp.voskhod.ru"
+    },
+    {
+      "action" : "allow",
+      "notes": "Shadowrocket Fake IP Range",
+      "process" : "identifier.JBJ55K5C9X\/com.liguangming.Shadowrocket",
+      "remote-addresses" : "198.18.0.0/15"
+    },
+    {
+      "action" : "allow",
+      "notes": "",
       "ports" : "443",
       "process" : "identifier.JBJ55K5C9X\/com.liguangming.Shadowrocket.PacketTunnel",
       "protocol" : "tcp",
@@ -241,6 +284,7 @@
     },
     {
       "action" : "allow",
+      "notes": "",
       "ports" : "8443",
       "process" : "identifier.JBJ55K5C9X\/com.liguangming.Shadowrocket.PacketTunnel",
       "protocol" : "tcp",
@@ -248,6 +292,7 @@
     },
     {
       "action" : "allow",
+      "notes": "",
       "ports" : "24917",
       "process" : "identifier.JBJ55K5C9X\/com.liguangming.Shadowrocket.PacketTunnel",
       "protocol" : "tcp",
