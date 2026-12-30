@@ -1,0 +1,104 @@
+{
+  "description" : "",
+  "name" : "Cardhop-Fantastical",
+  "rules" : [
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.85C27NK92C\/com.flexibits.cardhop.mac",
+      "protocol" : "tcp",
+      "remote-hosts" : "flexibits.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.85C27NK92C\/com.flexibits.fantastical2.mac",
+      "protocol" : "tcp",
+      "remote-hosts" : "flexibits.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.85C27NK92C\/com.flexibits.cardhop.mac",
+      "protocol" : "tcp",
+      "remote-hosts" : "api.flexibits.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.85C27NK92C\/com.flexibits.fantastical2.mac",
+      "protocol" : "tcp",
+      "remote-hosts" : "api.flexibits.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.85C27NK92C\/85C27NK92C.com.flexibits.fantastical2.mac.helper",
+      "protocol" : "tcp",
+      "remote-hosts" : "api.flexibits.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.85C27NK92C\/85C27NK92C.com.flexibits.fantastical2.mac.helper",
+      "protocol" : "tcp",
+      "remote-hosts" : "pushmac.flexibits.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.85C27NK92C\/85C27NK92C.com.flexibits.fantastical2.mac.helper",
+      "protocol" : "tcp",
+      "remote-hosts" : "p191-caldav.icloud.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.85C27NK92C\/com.flexibits.cardhop.mac",
+      "protocol" : "tcp",
+      "remote-hosts" : "gravatar.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.85C27NK92C\/com.flexibits.fantastical2.mac",
+      "protocol" : "tcp",
+      "remote-hosts" : "gravatar.com"
+    },
+    {
+      "action" : "deny",
+      "ports" : "443",
+      "process" : "identifier.85C27NK92C\/com.flexibits.cardhop.mac",
+      "protocol" : "udp",
+      "remote-hosts" : "gravatar.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.85C27NK92C\/85C27NK92C.com.flexibits.fantastical2.mac.helper",
+      "protocol" : "tcp",
+      "remote-hosts" : "apidata.googleusercontent.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.85C27NK92C\/85C27NK92C.com.flexibits.fantastical2.mac.helper",
+      "protocol" : "udp",
+      "remote-hosts" : "apidata.googleusercontent.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.85C27NK92C\/85C27NK92C.com.flexibits.fantastical2.mac.helper",
+      "protocol" : "tcp",
+      "remote-hosts" : "www.googleapis.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.85C27NK92C\/85C27NK92C.com.flexibits.fantastical2.mac.helper",
+      "protocol" : "udp",
+      "remote-hosts" : "www.googleapis.com"
+    }
+  ]
+}
