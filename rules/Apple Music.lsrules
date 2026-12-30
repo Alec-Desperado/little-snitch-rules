@@ -1,0 +1,146 @@
+{
+  "description" : "",
+  "name" : "Apple Music",
+  "rules" : [
+    {
+      "action" : "deny",
+      "ports" : "80",
+      "process" : "identifier.APPLE\/com.apple.Music",
+      "protocol" : "tcp",
+      "remote-hosts" : "c14621952.mgr.gcsp.cddbp.net"
+    },
+    {
+      "action" : "deny",
+      "ports" : "80",
+      "process" : "identifier.APPLE\/com.apple.Music",
+      "protocol" : "tcp",
+      "remote-hosts" : "c6398976.mgr.gcsp.cddbp.net"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.APPLE\/com.apple.Music",
+      "protocol" : "tcp",
+      "remote-hosts" : "amp-api-edge.music.apple.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.APPLE\/com.apple.Music",
+      "protocol" : "tcp",
+      "remote-hosts" : "amp-api.music.apple.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.APPLE\/com.apple.Music",
+      "protocol" : "tcp",
+      "remote-hosts" : "bag.itunes.apple.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.APPLE\/com.apple.Music",
+      "protocol" : "tcp",
+      "remote-hosts" : "fpinit.itunes.apple.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.APPLE\/com.apple.Music",
+      "protocol" : "tcp",
+      "remote-hosts" : "init.itunes.apple.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.APPLE\/com.apple.Music",
+      "protocol" : "tcp",
+      "remote-hosts" : "is1-ssl.mzstatic.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.APPLE\/com.apple.Music",
+      "protocol" : "tcp",
+      "remote-hosts" : "musicstatus.itunes.apple.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.APPLE\/com.apple.Music",
+      "protocol" : "tcp",
+      "remote-hosts" : "p42-buy.itunes.apple.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.APPLE\/com.apple.Music",
+      "protocol" : "tcp",
+      "remote-hosts" : "play.itunes.apple.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.APPLE\/com.apple.Music",
+      "protocol" : "tcp",
+      "remote-hosts" : "s.mzstatic.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.APPLE\/com.apple.Music",
+      "protocol" : "tcp",
+      "remote-hosts" : "se2.itunes.apple.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.APPLE\/com.apple.Music",
+      "protocol" : "tcp",
+      "remote-hosts" : "sf-api-token-service.itunes.apple.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.APPLE\/com.apple.Music",
+      "protocol" : "tcp",
+      "remote-hosts" : "upp.itunes.apple.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.APPLE\/com.apple.Music",
+      "protocol" : "udp",
+      "remote-hosts" : "amp-api-edge.music.apple.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.APPLE\/com.apple.Music",
+      "protocol" : "udp",
+      "remote-hosts" : "amp-api.music.apple.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.APPLE\/com.apple.Music",
+      "protocol" : "udp",
+      "remote-hosts" : "bag.itunes.apple.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.APPLE\/com.apple.Music",
+      "protocol" : "udp",
+      "remote-hosts" : "fpinit.itunes.apple.com"
+    },
+    {
+      "action" : "allow",
+      "ports" : "443",
+      "process" : "identifier.APPLE\/com.apple.Music",
+      "protocol" : "udp",
+      "remote-hosts" : "is1-ssl.mzstatic.com"
+    }
+  ]
+}
